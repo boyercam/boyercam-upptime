@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.irguk.co.uk.ico",
     "slug": "irguk-website",
     "status": "down",
-    "uptime": "99.00%",
-    "uptimeDay": "99.64%",
-    "uptimeWeek": "95.23%",
-    "uptimeMonth": "93.35%",
-    "uptimeYear": "97.68%",
+    "uptime": "98.99%",
+    "uptimeDay": "96.14%",
+    "uptimeWeek": "94.73%",
+    "uptimeMonth": "93.23%",
+    "uptimeYear": "97.67%",
     "time": 605,
     "timeDay": 0,
     "timeWeek": 465,
@@ -71,7 +71,7 @@
       "2026-12-22": 281,
       "2026-12-27": 261,
       "2026-12-30": 215,
-      "2027-01-01": 5
+      "2027-01-01": 56
     }
   },
   {
@@ -100,11 +100,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.rachelowens.co.uk.ico",
     "slug": "rachel-owens-website",
     "status": "down",
-    "uptime": "99.07%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "95.43%",
-    "uptimeMonth": "93.43%",
-    "uptimeYear": "97.84%",
+    "uptime": "99.06%",
+    "uptimeDay": "96.47%",
+    "uptimeWeek": "94.93%",
+    "uptimeMonth": "93.32%",
+    "uptimeYear": "97.83%",
     "time": 847,
     "timeDay": 0,
     "timeWeek": 871,
@@ -167,7 +167,7 @@
       "2026-12-22": 276,
       "2026-12-27": 251,
       "2026-12-30": 210,
-      "2027-01-01": 0
+      "2027-01-01": 51
     }
   },
   {
@@ -180,7 +180,7 @@
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
-    "uptimeYear": "79.19%",
+    "uptimeYear": "79.18%",
     "time": 502,
     "timeDay": 274,
     "timeWeek": 347,
@@ -213,7 +213,7 @@
       "2026-08-16": 77,
       "2026-08-17": 60,
       "2026-10-14": 87,
-      "2027-01-01": 231,
+      "2027-01-01": 282,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
